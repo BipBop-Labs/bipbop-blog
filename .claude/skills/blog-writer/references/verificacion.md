@@ -133,36 +133,49 @@ la razón a quien pregunta.
 | No se pudo verificar | Sin fuente a favor ni en contra | `[TODO: sin fuente para ...]` |
 | No verificable | Opinión, predicción, experiencia propia | Nada |
 
-## Cómo queda en el markdown
+## Cómo queda en el post
 
-El formato sale del `README.md` del repo. No uses HTML ni notas al pie.
+Edita el archivo que usa el sitio. Si existe `index.html`, edita ese archivo.
+Si solo existe `index.md`, edita el Markdown. Sigue el [README del repo](../../../../README.md).
+Evita las notas al pie.
 
-- **Dato con fuente**: link en línea sobre las palabras que respalda.
+Enlaza las palabras que respalda cada fuente. En las citas textuales, indica
+quién lo dijo, dónde y cuándo.
 
-  ```markdown
-  El modelo lo anunció [la empresa](https://ejemplo.com/anuncio) en septiembre.
-  ```
+### Markdown (`index.md`)
 
-- **Cita textual**: bloque de cita con quién, dónde y cuándo.
+```markdown
+El modelo lo anunció [la empresa](https://ejemplo.com/anuncio) en septiembre.
 
-  ```markdown
-  > El texto exacto, copiado de la fuente.
-  >
-  > Nombre Apellido, [título de la fuente](https://ejemplo.com/fuente), marzo de 2026
-  ```
+> El texto exacto, copiado de la fuente.
+>
+> Nombre Apellido, [título de la fuente](https://ejemplo.com/fuente), marzo de 2026
+```
 
-- **Cita pedida que no se encontró**:
-  `[TODO: no encontré la fuente de X; lo más cercano es <link>, que dice Y]`.
+El sitio muestra los `[TODO: ...]` de Markdown en rojo.
 
-- **Afirmación que no pasó**: la frase del autor queda intacta y el `[TODO]`
-  va justo después.
+### HTML (`index.html`)
 
-  ```markdown
-  Le caben unos 64 mil tokens por consulta. [TODO: el anuncio dice 32 mil: https://ejemplo.com/anuncio]
-  ```
+```html
+<p>El modelo lo anunció <a href="https://ejemplo.com/anuncio">la empresa</a> en septiembre.</p>
 
-Los `[TODO: ...]` salen en rojo en el sitio, así que el post no se publica con
-uno sin que el autor lo vea.
+<figure>
+  <blockquote><p>El texto exacto, copiado de la fuente.</p></blockquote>
+  <figcaption>Nombre Apellido, <cite><a href="https://ejemplo.com/fuente">título de la fuente</a></cite>, marzo de 2026</figcaption>
+</figure>
+```
+
+Usa la URL HTTP o HTTPS de la fuente que abriste en `href`. Escapa los
+caracteres especiales de HTML en el texto y los atributos. El sitio valida
+las URL y elimina scripts, estilos y manejadores de eventos del artículo.
+Usa `<mark>[TODO: ...]</mark>` para resaltar una nota pendiente en HTML.
+
+### Pendientes antes de publicar
+
+Si falta una cita que pidió el autor, deja un `[TODO: no encontré la fuente de X]`.
+Si encontraste una fuente cercana, enlázala en el aviso y explica qué dice.
+Si una afirmación no quedó confirmada, conserva la frase del autor y pon el
+`[TODO]` justo después. Por ejemplo, `[TODO: el anuncio dice 32 mil]`.
 
 ## El informe al autor
 

@@ -20,10 +20,11 @@ redacción de un post ya escrito. Si no hay texto del autor, pídeselo.
 
 ## Antes de escribir
 
-1. Lee el `README.md` del repo: define el formato de `index.md` y
-   `metadata.json`.
-2. Identifica el post (`posts/<slug>/`) y al autor. Si el post es nuevo, propón
-   el slug y crea `metadata.json` con `"draft": true`.
+1. Lee el `README.md` del repo para conocer los formatos y `metadata.json`.
+2. Identifica el post (`posts/<slug>/`) y al autor. Si existe `index.html`,
+   edita ese archivo. Si existe solo `index.md`, edita `index.md`. Para un post
+   nuevo, propón el slug, empieza con `index.md` y crea `metadata.json` con
+   `"draft": true`.
 3. Lee `voces/<autor>.md` dentro de esta skill. Si no existe, créala con este
    dictado siguiendo [references/voz.md](references/voz.md).
 4. Si el post ya tiene secciones, léelas completas. Son la referencia de cómo
@@ -73,8 +74,8 @@ No puedes:
 - suavizar una opinión, un garabato o un chiste;
 - adivinar una palabra dudosa: se deja `[TODO: ¿dijo X?]`.
 
-Los títulos de sección (`##`) salen de palabras del autor. Si no dio ninguno,
-propón uno corto y avísale.
+Los títulos de sección usan palabras del autor. Usa `##` en Markdown o `<h2>`
+en HTML. Si el autor no dio un título, propón uno corto y avísale.
 
 ### 3. Revisa la voz contra el dictado
 
@@ -96,7 +97,7 @@ Sigue [references/verificacion.md](references/verificacion.md). Las búsquedas
 de distintas afirmaciones son independientes: hazlas en paralelo.
 
 - **Citas pedidas.** Encuentra la fuente original, ábrela, confirma que dice lo
-  que el autor quiere citar, y ponla en el markdown.
+  que el autor quiere citar, y ponla en el post.
 - **Verificación.** Revisa cada afirmación verificable buscando primero lo que
   la contradice.
 
@@ -106,8 +107,8 @@ propones en el informe. El autor decide.
 
 ### 5. Escribe y reporta
 
-Escribe la sección en `posts/<slug>/index.md`. Después dile al autor, en este
-orden:
+Escribe la sección en el archivo que usa el sitio. Después dile al autor, en
+este orden:
 
 1. Lo que está mal o no se pudo verificar, con la fuente y una redacción
    sugerida.
