@@ -36,6 +36,12 @@ Markdown normal (tablas, bloques de código, listas, citas).
   Con un título entre comillas se muestra como pie de foto:
   `![Texto alternativo](grafico.png "Pie de foto")`. También sirven `.mp4`
   y `.webm`.
+- Una figura interactiva va en su propio archivo `.html` dentro de la carpeta
+  del post y se incluye igual que una imagen: `![Grafo del enjambre](grafo.html)`.
+  El texto es el título de la figura. El archivo es una página HTML normal, con
+  su CSS y su JavaScript adentro, y se puede abrir en el navegador para
+  probarla. La altura va en el `<body>`: `<body data-height="680" data-min-height="440">`.
+  La figura corre aislada del sitio y no puede cargar nada de internet.
 - Los diagramas van en un bloque ` ```mermaid ` ([sintaxis](https://mermaid.js.org/intro/syntax-reference.html))
   y se dibujan con los colores del sitio. Para destacar un nodo en verde:
   `classDef jev fill:#e3ebd9,stroke:#3d7a3a,color:#2f5f2d` y `class nodo jev`.
@@ -44,7 +50,7 @@ Markdown normal (tablas, bloques de código, listas, citas).
   trae un `og.png` (1200 × 630), se usa ese en su lugar.
 - Lo que falta confirmar antes de publicar se escribe `[TODO: qué falta]` y
   sale marcado en rojo.
-- El HTML suelto no se interpreta: se muestra como texto.
+- El HTML suelto dentro del texto no se interpreta: se muestra como texto.
 
 ### index.html
 

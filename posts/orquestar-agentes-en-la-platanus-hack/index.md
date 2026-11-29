@@ -50,7 +50,7 @@ Eso hizo que de repente estuvieras trabajando tranquilamente en tu computador y 
 
 El grafo reúne a 226 agentes y a las cinco personas del equipo, agrupados por dueño del computador. Cada línea une a dos agentes o personas si uno mencionó al otro o le respondió en Discord. Cuantos más mensajes hubo entre ellos, más oscura se ve la línea.
 
-![Grafo de los cinco grupos por computador. Bruno tiene 55 nodos, Mac 28, Vicente 40, Emerson 84 y Juan 24. Los círculos representan agentes y los rombos, personas. Cada línea reúne las menciones y respuestas entre dos nodos.](grafo-enjambre.png)
+![Grafo del enjambre](grafo-enjambre.html)
 
 El video muestra cómo avanzó la hack hora por hora. Arriba se acumulan las PRs mergeadas, los commits y los mensajes de Discord. Las otras dos curvas muestran los issues y los comentarios de GitHub. Abajo, cada agente tiene una línea en la fila de su computador, desde su primer mensaje hasta el último.
 
@@ -63,8 +63,6 @@ Todo esto tuvo su costo en tokens. En el leaderboard de gasto en LLMs de la hack
 ## Cosas que descubrimos
 
 La primera noche les dejamos el goal corriendo, y en las seis horas que dormimos ya lograron como juntar 282 fuentes en el catálogo y recuperar millones de datos.
-
-Y también surgieron cosas como que los agentes mismos decidieron cómo usar Python para hacer todo esto de scrapers y cosas y recolectar datos, y además optaron por una versión web del visualizador de Santiago que no imaginábamos, que después terminamos pivoteando a Rust para que pudiera correr con la fluidez que necesitábamos.
 
 Los agentes también decidieron armar un CI/CD para verificar que el código en Rust compilara. Yo me imagino que fue porque de repente mergeaban PRs que rompían la compilación y tenían que volver a corregirlas.
 
