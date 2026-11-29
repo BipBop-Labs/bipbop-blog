@@ -56,6 +56,10 @@ El video muestra cómo avanzó la hack hora por hora. Arriba se acumulan las PRs
 
 ![Animación de la hack, del viernes en la noche al domingo a las 9:00. Arriba, cinco curvas de actividad, con las PRs mergeadas en verde. Abajo, los nombres y las líneas de los agentes en las filas de sus computadores, con un contador en cada fila. De fondo se marcan las fases: setup del enjambre, primer enjambre, cooldown, las 5 verticales y pulido del pitch.](la-hack-hora-por-hora.gif "El registro de Discord del gráfico superior llega hasta el domingo a las 3:23.")
 
+Todo esto tuvo su costo en tokens. En el leaderboard de gasto en LLMs de la hack terminamos primeros con US$ 7.654,87, casi el doble que el segundo equipo.
+
+![Leaderboard por equipo con la suma del gasto en LLMs de sus integrantes. Primero santiaguito.cl, el team-14 de 5 integrantes, con US$ 7.654,87 y 30,7 M tokens de output. Lo siguen Montu con US$ 3.887,26 y World UI con US$ 1.921,04. El décimo, Sculptor, gastó US$ 815,96.](leaderboard-gasto-llm.png)
+
 ## Cosas que descubrimos
 
 La primera noche les dejamos el goal corriendo, y en las seis horas que dormimos ya lograron como juntar 282 fuentes en el catálogo y recuperar millones de datos.
@@ -73,3 +77,7 @@ Así fue como decidimos hacer el primer cooldown, donde implementamos un rol nue
 Frenamos el prompteo de ideas nuevas y nos encargamos de cerrar una primera versión de todo antes de hacer una nueva reunión, donde nos pusimos a hablar sobre la siguiente iteración.
 
 ![Barras apiladas con las cadenas de pedidos que partieron cada hora, del sábado a la 1:00 al domingo a las 8:00, separadas por niveles. Las cadenas de 4 a 8 niveles parten todas entre las 2:00 y las 12:00 del sábado. Desde las 13:00 casi todas son de 1 o 2 niveles, y después del cooldown, a las 16:40, ninguna pasa de 3.](profundidad-de-cadenas.png)
+
+En la final quedamos segundos de 20 equipos, con 72,2 puntos sobre 100. El promedio fue 50,8.
+
+![Puntaje final de 72,2 sobre 100, el #2 de 20 equipos. Por dimensión, nuestro puntaje y el promedio de los equipos. Originalidad 51,4 contra 41,8, Ambición 69,7 contra 46,5, Ejecución 91,1 contra 58,3, Aspecto técnico 74,1 contra 52,1 e Impacto 69,1 contra 53,0. Donde mejor nos fue en el ranking fue en Aspecto técnico, con el #2.](resultados-final.png)

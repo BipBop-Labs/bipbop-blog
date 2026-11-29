@@ -42,7 +42,6 @@ body{margin:0;padding:8px 8px 12px;background:#f7f5ef;color:#191816;font:16px/1.
 @media(max-width:720px){.swarm-plot{aspect-ratio:1.16}}
 </style>
 <figure class="swarm-graph">
-  <p class="swarm-fallback">Puedes abrir la imagen del grafo desde el enlace que sigue al gráfico interactivo.</p>
   <canvas class="swarm-plot" id="swarm-plot" tabindex="0" role="img" hidden
     aria-label="Grafo de 231 nodos y 2.268 enlaces entre pares. Grupos por computador: Bruno 55, Mac 28, Vicente 40, Emerson 84 y Juan 24."
     aria-description="Usa las flechas para elegir un nodo. Si el nodo tiene enlaces, pulsa Tab para consultarlos. Usa los corchetes para recorrer todos los enlaces y Escape para limpiar la selección.">Grafo del enjambre. Los colores indican el computador principal.</canvas>
@@ -752,18 +751,17 @@ body{margin:0;padding:8px 8px 12px;background:#f7f5ef;color:#191816;font:16px/1.
   });
 
   layout();
-  const figure = canvas.closest('figure');
   canvas.hidden = false;
   document.getElementById('swarm-detail').hidden = false;
-  figure.querySelector('.swarm-fallback').hidden = true;
   new ResizeObserver(resize).observe(canvas);
   resize();
 })();
 </script>
 </template>
-<p><a href="grafo-enjambre.png" aria-description="Grafo de los cinco grupos por computador. Bruno tiene 55 nodos, Mac 28, Vicente 40, Emerson 84 y Juan 24. Los círculos representan agentes y los rombos, personas. Cada línea reúne las menciones y respuestas entre dos nodos.">Ver la imagen del grafo del enjambre</a></p>
 <p>El video muestra cómo avanzó la hack hora por hora. Arriba se acumulan las PRs mergeadas, los commits y los mensajes de Discord. Las otras dos curvas muestran los issues y los comentarios de GitHub. Abajo, cada agente tiene una línea en la fila de su computador, desde su primer mensaje hasta el último.</p>
 <figure><img src="la-hack-hora-por-hora.gif" alt="Animación de la hack, del viernes en la noche al domingo a las 9:00. Arriba, cinco curvas de actividad, con las PRs mergeadas en verde. Abajo, los nombres y las líneas de los agentes en las filas de sus computadores, con un contador en cada fila. De fondo se marcan las fases: setup del enjambre, primer enjambre, cooldown, las 5 verticales y pulido del pitch."><figcaption>El registro de Discord del gráfico superior llega hasta el domingo a las 3:23.</figcaption></figure>
+<p>Todo esto tuvo su costo en tokens. En el leaderboard de gasto en LLMs de la hack terminamos primeros con US$ 7.654,87, casi el doble que el segundo equipo.</p>
+<figure><img src="leaderboard-gasto-llm.png" alt="Leaderboard por equipo con la suma del gasto en LLMs de sus integrantes. Primero santiaguito.cl, el team-14 de 5 integrantes, con US$ 7.654,87 y 30,7 M tokens de output. Lo siguen Montu con US$ 3.887,26 y World UI con US$ 1.921,04. El décimo, Sculptor, gastó US$ 815,96."></figure>
 <h2 id="cosas-que-descubrimos">Cosas que descubrimos</h2>
 <p>La primera noche les dejamos el goal corriendo, y en las seis horas que dormimos ya lograron como juntar 282 fuentes en el catálogo y recuperar millones de datos.</p>
 <p>Y también surgieron cosas como que los agentes mismos decidieron cómo usar Python para hacer todo esto de scrapers y cosas y recolectar datos, y además optaron por una versión web del visualizador de Santiago que no imaginábamos, que después terminamos pivoteando a Rust para que pudiera correr con la fluidez que necesitábamos.</p>
@@ -773,3 +771,5 @@ body{margin:0;padding:8px 8px 12px;background:#f7f5ef;color:#191816;font:16px/1.
 <p>Así fue como decidimos hacer el primer cooldown, donde implementamos un rol nuevo para un agente, el &quot;cerrador&quot;, que se encargaba de ir dando vueltas agente por agente preguntando qué necesitaba y cómo lo podía terminar.</p>
 <p>Frenamos el prompteo de ideas nuevas y nos encargamos de cerrar una primera versión de todo antes de hacer una nueva reunión, donde nos pusimos a hablar sobre la siguiente iteración.</p>
 <img src="profundidad-de-cadenas.png" alt="Barras apiladas con las cadenas de pedidos que partieron cada hora, del sábado a la 1:00 al domingo a las 8:00, separadas por niveles. Las cadenas de 4 a 8 niveles parten todas entre las 2:00 y las 12:00 del sábado. Desde las 13:00 casi todas son de 1 o 2 niveles, y después del cooldown, a las 16:40, ninguna pasa de 3." loading="lazy" decoding="async">
+<p>En la final quedamos segundos de 20 equipos, con 72,2 puntos sobre 100. El promedio fue 50,8.</p>
+<figure><img src="resultados-final.png" alt="Puntaje final de 72,2 sobre 100, el #2 de 20 equipos. Por dimensión, nuestro puntaje y el promedio de los equipos. Originalidad 51,4 contra 41,8, Ambición 69,7 contra 46,5, Ejecución 91,1 contra 58,3, Aspecto técnico 74,1 contra 52,1 e Impacto 69,1 contra 53,0. Donde mejor nos fue en el ranking fue en Aspecto técnico, con el #2."></figure>
