@@ -1,23 +1,28 @@
 # bipbop-blog
 
-Los posts de [bipbop.cl/blog](https://bipbop.cl/blog). El sitio lee este repo,
-convierte el markdown y lo muestra: publicar un post es hacer push acá, sin
-desplegar nada. Los cambios tardan hasta 5 minutos en verse.
+Los posts de [bipbop.cl/blog](https://bipbop.cl/blog). El sitio lee este repo y
+renderiza los posts en Markdown o HTML. Para publicar un post, haz push a este
+repo. El sitio consulta los cambios cada 20 minutos.
 
 ## Un post
 
 Una carpeta por post dentro de `posts/`, en minúsculas y con guiones. La URL
 sale del título (`# La mejor UX` se ve en `bipbop.cl/blog/la-mejor-ux`); la
 del nombre de la carpeta también sirve y redirige a esa. Lo normal es que la
-carpeta se llame igual que la URL: al editar en la página se renombra sola.
-Ojo: cambiar el título de un post publicado cambia su URL.
+carpeta se llame igual que la URL. El editor de la página renombra la carpeta
+de un post en Markdown cuando cambias el título. El título de un post publicado
+determina su URL.
 
 ```
 posts/jev/
-├── index.md         el texto
+├── index.md         el texto (también puedes usar index.html)
 ├── metadata.json    quién lo escribió y si es borrador
 └── grafico.png      imágenes, al lado del texto
 ```
+
+Si la carpeta tiene `index.html` e `index.md`, el sitio usa `index.html`.
+Edita el archivo que usa el sitio. Para un post nuevo, puedes empezar con
+`index.md` y usar el editor de la página.
 
 ### index.md
 
@@ -41,6 +46,15 @@ Markdown normal (tablas, bloques de código, listas, citas).
   sale marcado en rojo.
 - El HTML suelto no se interpreta: se muestra como texto.
 
+### index.html
+
+Edita `index.html` en este repo. Usa `<h1>` para el título y `<h2>` para las
+secciones del índice. El sitio genera los enlaces de sección a partir de sus
+títulos. Usa rutas relativas para enlazar imágenes o videos del post, incluso
+si están en subcarpetas. Puedes agregar figuras interactivas con
+`<template data-blog-interactive>`. El README del sitio explica los atributos
+de la figura y la política del iframe. [Guía de HTML del sitio](https://github.com/BipBop-Labs/bipbop.cl#blog)
+
 ### metadata.json
 
 ```json
@@ -59,10 +73,11 @@ Markdown normal (tablas, bloques de código, listas, citas).
 - `aliases`: opcional. Las URLs que tuvo el post antes de cambiarle el
   título (`["titulo-viejo"]`), para que los enlaces ya compartidos redirijan
   a la nueva.
-- `date`: opcional (`"2026-09-22"`). Sin esto, la fecha es la del primer
-  commit de `index.md`.
+- `date` es opcional (por ejemplo, `"2026-09-22"`). Si pasas un post publicado
+  de Markdown a HTML, indica la fecha original en `date` para conservarla.
+  Si falta `date`, el sitio usa la fecha del primer commit del archivo activo.
 
-## Escribir en la página
+## Editar un post en Markdown en la página
 
 Con este repo al lado del sitio (`bipbop/bipbop-blog` y `bipbop/bipbop.cl`),
 en el repo del sitio:
