@@ -1,7 +1,5 @@
 # Slop Factory: orquestando agentes en la Platanus Hack
 
-Cómo ganamos nuestro track y *casi* la Platanus Hack 26 de Santiago
-
 ![Dibujo a mano con el texto «the Slop Factory». Abajo, una fila de computadores y robots sobre una cinta transportadora, y al final un monstruo grande que se los come.](slop-factory.png)
 
 El fin de semana del 20 al 22 de noviembre fuimos con el equipo a participar de la [Platanus Hack](https://hack.platan.us/26-cl). Éramos cinco, Francisco Mackenney, Vicente Matus, Emerson Salazar, Bruno Farfán y Juan Vargas, y teníamos 36 horas para construir algo.
